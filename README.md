@@ -1,0 +1,14 @@
+# 산책 지도 자료
+
+캠핑장 둘레 5km 산책 지도를 그리는 데 쓰는 자료입니다. 파일 이름은 `위도_경도.json` 이고, `index.json` 은 자료가 있는 자리 목록입니다(위도와 경도에 1만을 곱한 값을 차례로 적음).
+
+길은 지도 자료에 이어져 있는 것만 담았습니다. 실제와 다를 수 있으니 현장 안내를 먼저 따르세요.
+
+## 출처와 이용 조건
+
+이 자료 묶음은 [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 로 공개합니다.
+
+- 길, 물, 땅, 건물: © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) (ODbL), [Overture Maps Foundation](https://overturemaps.org) 2026-12-16.0
+- 가게와 볼 곳 이름: Overture Maps Foundation (CDLA Permissive 2.0 등)
+- 높이: USGS SRTM, Mapzen (Terrain Tiles)
+- 숲: © ESA WorldCover project 2020 / Contains modified Copernicus Sentinel data (2020) processed by ESA WorldCover consortium (CC BY 4.0)
