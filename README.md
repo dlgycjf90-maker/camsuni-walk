@@ -9,6 +9,7 @@
 이 자료 묶음은 [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 로 공개합니다.
 
 - 길, 물, 땅, 건물: © [OpenStreetMap 기여자](https://www.openstreetmap.org/copyright) (ODbL), [Overture Maps Foundation](https://overturemaps.org) 2026-12-16.0
+- 건물 일부: Qian Shi 외, [A first high-quality vector data of buildings in East Asian countries based on a comprehensive large-scale mapping framework](https://doi.org/10.5281/zenodo.8174931) (Zenodo, 2023, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Overture Maps 에 든 것을 골라 모양을 단순하게 고쳤습니다.
 - 가게와 볼 곳 이름: Overture Maps Foundation (CDLA Permissive 2.0 등)
 - 높이: USGS SRTM, Mapzen (Terrain Tiles)
 - 숲: © ESA WorldCover project 2020 / Contains modified Copernicus Sentinel data (2020) processed by ESA WorldCover consortium (CC BY 4.0)
